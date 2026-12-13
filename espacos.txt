@@ -1,0 +1,2 @@
+M01:Mesa compartilhada:10.0:mesa
+S01:Sala Caatinga:40.0:sala:8
