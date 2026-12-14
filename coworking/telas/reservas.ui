@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pagina_reservas</class>
+ <widget class="QMainWindow" name="pagina_reservas">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>960</width>
+    <height>620</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>960</width>
+    <height>620</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Hub Potengi</string>
+  </property>
+  <property name="styleSheet">
+   <string>QMainWindow {{ background:#f4f6f4; }} QLabel {{ color:#333333; }} QLineEdit,QComboBox,QSpinBox {{ background:white; border:1px solid #c8c8c8; padding:2px; }} QPushButton {{ padding:3px 8px; }}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="layout_principal">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <layout class="QVBoxLayout" name="layout_menu">
+      <property name="spacing">
+       <number>5</number>
+      </property>
+      <property name="leftMargin">
+       <number>10</number>
+      </property>
+      <property name="topMargin">
+       <number>14</number>
+      </property>
+      <property name="rightMargin">
+       <number>10</number>
+      </property>
+      <property name="bottomMargin">
+       <number>10</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="lbl_logo">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>105</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string>color:white;border:1px dashed #cdbde0;font-size:9px;</string>
+        </property>
+        <property name="text">
+         <string>LOGO DO GRUPO
+(imagens/logo.png)</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_inicio">
+        <property name="styleSheet">
+         <string>background:transparent;color:white;text-align:left;padding:5px 8px;border:0;</string>
+        </property>
+        <property name="text">
+         <string>Início</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_espacos">
+        <property name="styleSheet">
+         <string>background:transparent;color:white;text-align:left;padding:5px 8px;border:0;</string>
+        </property>
+        <property name="text">
+         <string>Espaços</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_reservas">
+        <property name="styleSheet">
+         <string>background-color:#8062a8;color:white;text-align:left;padding:5px 8px;border:0;</string>
+        </property>
+        <property name="text">
+         <string>Reservas</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="menu_spacer">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_nome_coworking">
+        <property name="styleSheet">
+         <string>color:#e6dff0;font-size:9px;</string>
+        </property>
+        <property name="text">
+         <string>Hub Potengi</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="layout_conteudo">
+      <property name="spacing">
+       <number>7</number>
+      </property>
+      <property name="leftMargin">
+       <number>20</number>
+      </property>
+      <property name="topMargin">
+       <number>16</number>
+      </property>
+      <property name="rightMargin">
+       <number>18</number>
+      </property>
+      <property name="bottomMargin">
+       <number>14</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="lbl_titulo_pagina">
+        <property name="styleSheet">
+         <string>font-size:18px;font-weight:600;color:#604184;</string>
+        </property>
+        <property name="text">
+         <string>Nova reserva</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="layout_reservas">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QFrame" name="painel_nova_reserva">
+          <property name="styleSheet">
+           <string>QFrame{background:#f5f7f5;border:1px solid #e0e2df;}</string>
+          </property>
+          <layout class="QVBoxLayout" name="layout_form_reserva">
+           <property name="spacing">
+            <number>5</number>
+           </property>
+           <property name="leftMargin">
+            <number>10</number>
+           </property>
+           <property name="topMargin">
+            <number>8</number>
+           </property>
+           <property name="rightMargin">
+            <number>10</number>
+           </property>
+           <property name="bottomMargin">
+            <number>8</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="lbl_adicionar_item">
+             <property name="styleSheet">
+              <string>font-size:11px;font-weight:600;</string>
+             </property>
+             <property name="text">
+              <string>Adicionar item</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="row_cliente">
+             <property name="spacing">
+              <number>5</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="row_cliente_label">
+               <property name="minimumSize">
+                <size>
+                 <width>78</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Cliente:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_cliente">
+               <property name="placeholderText">
+                <string>Startup Raiz</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="row_espaco">
+             <property name="spacing">
+              <number>5</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="row_espaco_label">
+               <property name="minimumSize">
+                <size>
+                 <width>78</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Espaço:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_espaco">
+               <item>
+                <property name="text">
+                 <string>S01 - Sala Caatinga (R$ 40,00/h)</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="row_horas">
+             <property name="spacing">
+              <number>5</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="row_horas_label">
+               <property name="minimumSize">
+                <size>
+                 <width>78</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Horas:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="spn_horas">
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>24</number>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="row_pessoas">
+             <property name="spacing">
+              <number>5</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="row_pessoas_label">
+               <property name="minimumSize">
+                <size>
+                 <width>78</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Pessoas:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="spn_pessoas">
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>100</number>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_adicionar_item">
+             <property name="text">
+              <string>Adicionar item</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="row_pagamento">
+             <property name="spacing">
+              <number>5</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="row_pagamento_label">
+               <property name="minimumSize">
+                <size>
+                 <width>78</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Pagamento:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_pagamento">
+               <item>
+                <property name="text">
+                 <string>Pix</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Cartão</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Dinheiro</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_total">
+             <property name="styleSheet">
+              <string>font-size:16px;font-weight:700;color:#222;</string>
+             </property>
+             <property name="text">
+              <string>Total: R$ 0,00 (Pix - 5%)</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="layout_botoes_reserva">
+             <property name="spacing">
+              <number>6</number>
+             </property>
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QPushButton" name="btn_finalizar">
+               <property name="text">
+                <string>Finalizar reserva</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_cancelar">
+               <property name="text">
+                <string>Cancelar</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="res_form_spacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>80</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="layout_itens">
+          <property name="spacing">
+           <number>5</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="lbl_itens_reserva">
+            <property name="styleSheet">
+             <string>font-size:11px;font-weight:600;</string>
+            </property>
+            <property name="text">
+             <string>Itens da reserva</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QListWidget" name="lst_itens"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_remover_item">
+            <property name="text">
+             <string>Remover item selecionado</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_total_faturado">
+        <property name="styleSheet">
+         <string>font-size:11px;font-weight:600;color:#604184;</string>
+        </property>
+        <property name="text">
+         <string>Total faturado: R$ 0,00</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
