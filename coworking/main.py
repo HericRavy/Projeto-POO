@@ -1,6 +1,16 @@
 from modelo.coworking import *
 from modelo.espaco import *
 from modelo.reserva import *
+import sys
+from PySide6.QtWidgets import QApplication
+from PySide6.QtUiTools import QUiLoader
+ 
+app = QApplication(sys.argv)
+inicio = QUiLoader().load("telas/inicio.ui")
+loader = QUiLoader 
+inicio.show()
+
+sys.exit(app.exec())
 
 coworking = Coworking("Espaço Maker")
 
